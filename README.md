@@ -84,6 +84,7 @@ List of cellular automata implementations
 * [h3nnn4n/Rule110](https://github.com/h3nnn4n/Rule110) - Rule 110 in Haskell
 
 ## Cellular automata (general demos)
+* [James-HoneyBadger/TesseraGrid](https://github.com/James-HoneyBadger/TesseraGrid) - Native Rust/egui simulator with multiple automata, custom rules, RLE patterns, a timeline and headless CLI.
 * https://www.wolframalpha.com/examples/science-and-technology/computational-sciences/cellular-automata/
 * https://demonstrations.wolfram.com/topic.html?topic=cellular+automata&limit=20
 * https://codepen.io/bigsweater/full/VKZmkq
