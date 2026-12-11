@@ -68,7 +68,7 @@ List of cellular automata implementations
 * http://www.emergentmind.com/elementary-cellular-automata
 * http://devinacker.github.io/celldemo/
 * http://oshibka404.github.io/eca/
-* [CA2026 — 1D Cellular Automaton Explorer](https://kypaku.github.io/pages/ca2026) - automated rule-space scanning with behavior classification and chaos detection, large-scale diagram rendering.
+* [CA2026 — 1D Cellular Automaton Explorer](https://kypaku.github.io/pages/ca2026) ([source](https://github.com/Kypaku/cellular-automata-explorer)) - 2–36 states, totalistic and lookup-table rules over several previous rows, batch rule-space scans with behavior classification and glider detection, shareable rule links.
 * [elliotwaite/rule-30-and-game-of-life](https://github.com/elliotwaite/rule-30-and-game-of-life) - 2D animation: Rule 30 fed into Game of Life
 * [zmwangx/rule30](https://github.com/zmwangx/rule30) - Rule 30 implementation with visualization, Python
 * [dperjar/rule30](https://github.com/dperjar/rule30) - Rule 30 via JS + canvas
