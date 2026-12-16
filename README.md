@@ -108,6 +108,7 @@ List of cellular automata implementations
 * [Python](https://github.com/goshdarngames/Autumn-CA)
 * [Stigmery - Game of Life, cyclic CA and Gray-Scott reaction-diffusion](https://stigmery.com/examples)
 * [Game of Society](https://github.com/alirizasaral/game_of_society) - Browser-based programmable cellular automata where cells can have multiple properties and transition rules are written in JavaScript.
+* [Quanta](https://quanta-universe.vercel.app/) - Quantum-inspired cellular automaton in the browser (WebGL2): a complex Ginzburg–Landau field with evolving neural creatures and laws of physics that mutate themselves. [Source](https://github.com/MadaraUchiha-tech/quanta)
 
 ## Continuous CA (Lenia, SmoothLife)
 * [Lenia "smooth" is a cellular automaton with continuous states and continuous space-time](https://github.com/Chakazul/Lenia)
