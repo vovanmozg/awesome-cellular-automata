@@ -78,6 +78,7 @@ List of cellular automata implementations
 * [Elementary Cellular Automaton Simulator & Rule Table](https://9revolution9.com/games/automaton/eca) - Run any of the 256 rules in the browser, with the output mapping for each and which of the 88 independent rules it is equivalent to (mirror, complement or palindrome)
 * [mathieucaroff/rule110](https://github.com/mathieucaroff/rule110) - Turing-complete Rule 110 in HTML5 canvas
 * [Elementary cellular automata: all 256 rules](https://neuralcosmology.com/en/experiments/cc-comp-rule110) - pick any rule number in the browser, Rule 110 by default, embeddable with an iframe
+* [Teach Yourself Systems: Elementary Cellular Automata](https://teachyourselfsystems.com/examples/elementary-ca) - browser simulator comparing Rules 30, 90 and 110 from the same starting cell, with a rule table for trying all 256 elementary rules
 * [tom-p-reichel/svg-is-turing-complete](https://github.com/tom-p-reichel/svg-is-turing-complete) - Rule 110 implemented in SVG
 * [slightknack/machine-110](https://github.com/slightknack/machine-110) - Compiler targeting Rule 110 as a Turing-complete substrate
 * [cshenton/oneten](https://github.com/cshenton/oneten) - Rule 110 in Go
