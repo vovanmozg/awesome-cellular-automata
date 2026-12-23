@@ -130,6 +130,7 @@ List of cellular automata implementations
 * [rreusser/regl-smooth-life](https://github.com/rreusser/regl-smooth-life) - SmoothLife on GPU via regl
 * [tscheepers/SmoothLife-Swift](https://github.com/tscheepers/SmoothLife-Swift) - SmoothLife for iPhone (Metal + vDSP)
 * [travisbrown/smoothlife](https://github.com/travisbrown/smoothlife) - Haskell port of SmoothLife
+* [minh27ten/evoslab](https://github.com/minh27ten/evoslab) - Offline single-file HTML artificial life simulator coupling WebGL2 Lenia continuous CA, Q10 thermal/wildfires, 20 body plans, and 32x16x16x8 NEAT brains
 
 ## WireWorld, Langton's Ant, Brian's Brain, cyclic CA
 * [nst/Wireworld](https://github.com/nst/Wireworld) - Wireworld explorer in Swift
